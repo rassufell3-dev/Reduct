@@ -1,0 +1,14 @@
+name: Teste Inicial Reduct
+
+on:
+  workflow_dispatch:
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar código do repositório
+        uses: actions/checkout@v4
+
+      - name: Mensagem de teste
+        run: echo "Workflow inicial criado com sucesso!"
